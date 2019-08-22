@@ -22,4 +22,7 @@
 - Enfermedad
 - Humedad
 
+##Notificaciones
 
+- Riego
+- Alerta
