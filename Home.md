@@ -2,7 +2,7 @@
 
 ## Ontologías
 
-# Usuario
+- Usuario
 
 - Calendario
 - Evento
