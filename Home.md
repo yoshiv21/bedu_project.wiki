@@ -25,5 +25,5 @@
 ## Notificaciones
 
 - Riego
-- [Alerta] (Alerta)
+- [Alerta](Alerta)
 - Temperatura
