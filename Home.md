@@ -6,7 +6,7 @@
 
 - Calendario
 - Evento
-- Alerta
+- [Alerta] [Alerta]
 - Temperatura local
 - Programar riego
    - Conexión con hardware
